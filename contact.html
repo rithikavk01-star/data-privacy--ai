@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethical AI Healthcare | Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">Ethical<span>MedAI</span></a>
+        <ul>
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="solution.html" class="nav-link">Solution</a></li>
+            <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="fade-in">
+        <div class="page-header">
+            <h1 class="floating">Record Patient Remedy</h1>
+            <p>Submit and store your treatment logs locally. Data never leaves your device.</p>
+        </div>
+
+        <div class="contact-container card delay-1">
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Patient Name / Identifier</label>
+                    <input type="text" id="name" class="form-control" placeholder="Enter Full Name..." required>
+                </div>
+                <div class="form-group">
+                    <label for="remedy">Treatment / Remedy Plan</label>
+                    <textarea id="remedy" class="form-control" rows="4" placeholder="Detail the medical remedy..." required></textarea>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Save Secure Local Data</button>
+            </form>
+
+            <div class="saved-data-section">
+                <h3 style="margin-bottom: 1.5rem; color: #fff;">Saved Local Records</h3>
+                <div id="savedDataContainer" class="saved-items">
+                    <!-- Javascript populates -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EthicalMedAI. Safeguarding Patient Data Worldwide.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
